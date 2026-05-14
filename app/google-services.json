@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "993512699482",
+    "firebase_url": "https://kaushalyakarnataka-65ec6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "kaushalyakarnataka-65ec6",
+    "storage_bucket": "kaushalyakarnataka-65ec6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993512699482:android:bec1b42bfe16ea4eab4a63",
+        "android_client_info": {
+          "package_name": "com.example.kaushalyakarnataka"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "993512699482-jcv4avjddqnqs1mq7q88il7249i13tb3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.kaushalyakarnataka",
+            "certificate_hash": "3f19dd75e3c88616459e9d5acf0c49ba461e00a8"
+          }
+        },
+        {
+          "client_id": "993512699482-jrggli207ch5qt7ic2s0o45up125c943.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEgBjVXEtB2EuKJjGuyuRuMX0uHXndvec"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "993512699482-jrggli207ch5qt7ic2s0o45up125c943.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
